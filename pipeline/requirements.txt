@@ -1,0 +1,6 @@
+opendataloader-pdf==2.5.25
+pypdf
+numpy
+sentence-transformers
+transformers
+google-genai
